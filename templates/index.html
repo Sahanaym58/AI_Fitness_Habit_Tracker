@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Fitness Habit Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏋 AI Fitness Habit Tracker</h1>
+
+<form action="/predict" method="POST">
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Age</label>
+<input type="number" name="age" required>
+
+<label>Height (cm)</label>
+<input type="number" name="height" required>
+
+<label>Weight (kg)</label>
+<input type="number" name="weight" required>
+
+<label>Fitness Goal</label>
+
+<select name="goal">
+
+<option>Weight Loss</option>
+<option>Muscle Gain</option>
+<option>General Fitness</option>
+
+</select>
+
+<label>Mood</label>
+
+<select name="mood">
+
+<option>Happy</option>
+<option>Normal</option>
+<option>Tired</option>
+
+</select>
+
+<label>Sleep Hours</label>
+<input type="number" name="sleep" required>
+
+<label>Water Intake (Litres)</label>
+<input type="number" name="water" required>
+
+<label>Workout Days Per Week</label>
+<input type="number" name="workouts" required>
+
+<label>Skipped Workouts This Week</label>
+<input type="number" name="skipped" required>
+
+<input type="submit" value="Predict Fitness Habit">
+
+</form>
+
+</div>
+
+</body>
+</html>

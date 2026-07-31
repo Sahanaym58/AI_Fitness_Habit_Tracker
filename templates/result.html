@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Fitness Habit Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏋 AI Fitness Habit Tracker Report</h1>
+
+<h2>👤 User Details</h2>
+
+<table>
+
+<tr>
+<th>Name</th>
+<td>{{ name }}</td>
+</tr>
+
+<tr>
+<th>Age</th>
+<td>{{ age }}</td>
+</tr>
+
+<tr>
+<th>Fitness Goal</th>
+<td>{{ goal }}</td>
+</tr>
+
+</table>
+
+<h2>📊 Behavioral AI Analysis</h2>
+
+<table>
+
+<tr>
+<th>Habit Score</th>
+<td>{{ score }}%</td>
+</tr>
+
+<tr>
+<th>Prediction</th>
+<td>{{ prediction }}</td>
+</tr>
+
+<tr>
+<th>Risk Level</th>
+<td>{{ risk }}</td>
+</tr>
+
+<tr>
+<th>BMI</th>
+<td>{{ bmi }}</td>
+</tr>
+
+<tr>
+<th>BMI Status</th>
+<td>{{ bmi_status }}</td>
+</tr>
+
+<tr>
+<th>Calories Burned</th>
+<td>{{ calories }} kcal</td>
+</tr>
+
+</table>
+
+<h2>🏋 Workout Recommendation</h2>
+
+<p><b>{{ workout_plan }}</b></p>
+
+<p>{{ recommendation }}</p>
+
+<h2>📅 Dynamic Workout Schedule</h2>
+
+<ul>
+
+{% for day in schedule %}
+
+<li>{{ day }}</li>
+
+{% endfor %}
+
+</ul>
+
+<h2>💧 Water Reminder</h2>
+
+<p>{{ reminder }}</p>
+
+<h2>😴 Sleep Analysis</h2>
+
+<p>{{ sleep_msg }}</p>
+
+<h2>💪 AI Motivational Message</h2>
+
+<p>{{ message }}</p>
+
+<a href="/" class="btn">Predict Again</a>
+
+</div>
+
+</body>
+</html>
